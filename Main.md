@@ -1,3 +1,3 @@
-# Class main
+# Class: Main
 ## Class variables
 ## Methods
